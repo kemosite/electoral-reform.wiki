@@ -1,1 +1,1 @@
-Mixed Single Vote
+Ballot selection functions as a vote for both the candidate and the party.
