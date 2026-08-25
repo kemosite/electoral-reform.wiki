@@ -1,4 +1,5 @@
 > A mixed single vote (MSV)[[1]](https://en.wikipedia.org/wiki/Mixed_single_vote#cite_note-:0-1) is a type of [ballot](https://en.wikipedia.org/wiki/Ballot) in [mixed-member electoral systems](https://en.wikipedia.org/wiki/Mixed_electoral_system), where voters cast a single vote in an election, which is used both for electing a local candidate and as a vote for a party affiliated with that candidate according to the rules of the [electoral system](https://en.wikipedia.org/wiki/Electoral_system)
+
 [Wikipedia: Mixed Single Vote](https://en.wikipedia.org/wiki/Mixed_single_vote)
 
-In the context of this electoral reform model, an approval ballot would be used for a mixed single vote to satisfy both a proportional accounting, and simplicity of participation.
+In the context of this electoral reform model, an [approval ballot](https://github.com/kemosite/electoral-reform/wiki/Approval-Ballot) would be used for a mixed single vote to satisfy both a proportional accounting, and simplicity of participation.
