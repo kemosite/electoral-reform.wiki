@@ -5,8 +5,8 @@ The Sainte‐Laguë method is a divisor method for allocating seats.
 > quotient = V / (2s + 1)
 
 > Where:
-* V is the total number of votes that party received, and
-* s is the number of seats that have been allocated so far to that party, initially 0 for all parties.
+> * V is the total number of votes that party received, and
+> * s is the number of seats that have been allocated so far to that party, initially 0 for all parties.
 
 > Whichever party has the highest quotient gets the next seat allocated, and their quotient is recalculated. The process is repeated until all seats have been allocated.
 
