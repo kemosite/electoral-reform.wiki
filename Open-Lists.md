@@ -1,3 +1,5 @@
 > Open list describes any variant of [party-list proportional representation](https://en.wikipedia.org/wiki/Party-list_proportional_representation) where voters have at least some influence on the order in which a [party](https://en.wikipedia.org/wiki/Political_party)'s [candidates](https://en.wikipedia.org/wiki/Candidate) are elected. This is as opposed to [closed list](https://en.wikipedia.org/wiki/Closed_list), in which party lists are in a predetermined, fixed order by the time of the election and gives the general voter no influence at all on the position of the candidates placed on the [party list](https://en.wikipedia.org/wiki/Party_list).
 
+[Wikipedia: Open List](https://en.wikipedia.org/wiki/Open_list)
+
 For this model, the chosen candidates would be those from ridings that did not secure a majority vote. The selection from these open lists would be decided by using the [Sainte‐Laguë Method](https://github.com/kemosite/electoral-reform/wiki/Sainte%E2%80%90Lagu%C3%AB-Method) for allocating seats.
