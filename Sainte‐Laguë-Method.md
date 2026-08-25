@@ -1,1 +1,1 @@
-Sainte-Laguë Method
+Quotient calculation.
