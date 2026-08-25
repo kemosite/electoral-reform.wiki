@@ -3,3 +3,9 @@
 [Wikipedia: Mixed Single Vote](https://en.wikipedia.org/wiki/Mixed_single_vote)
 
 In the context of this electoral reform model, an [approval ballot](https://github.com/kemosite/electoral-reform/wiki/Approval-Ballot) would be used for a mixed single vote to satisfy both a proportional accounting, and simplicity of participation.
+
+To retain preference of local representation in this MMP model, candidates that successfully achieve a democratic majority vote in their respective ridings are awarded seats first. Remaining seats with no majority elected candidate are added to each party's open list, with each representative of those ridings also automatically added to their party's open list.
+
+![Mixed Single Vote Seat Assignment](https://github.com/kemosite/electoral-reform/blob/main/Mixed%20Single%20Vote%20-%20Seat%20Assignment.png?raw=true)
+
+The end result is that open list seats will be filled proportionately with local candidates from their ridings.
