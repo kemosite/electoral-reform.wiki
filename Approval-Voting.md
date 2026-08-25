@@ -1,1 +1,1 @@
-Approval Voting
+Check a box to indicate your preference.
