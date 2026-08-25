@@ -11,3 +11,5 @@ The Sainte‐Laguë method is a divisor method for allocating seats.
 > Whichever party has the highest quotient gets the next seat allocated, and their quotient is recalculated. The process is repeated until all seats have been allocated.
 
 [Wikipedia: Sainte‐Laguë Method](https://en.wikipedia.org/wiki/Sainte-Lagu%C3%AB_method)
+
+When applying this method after seats won by democratic majority have been counted, the initial quotients will reflect the number of party seats already won.
