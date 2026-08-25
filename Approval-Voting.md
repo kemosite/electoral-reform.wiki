@@ -1,1 +1,1 @@
-Check a box to indicate your preference.
+Approval voting is a system that allows voters to select or "approve of" as many candidates as they want. It also allows for choosing a single candidate. The benefit of this system is that is eliminates the problem of vote-splitting. If a voter wants to approve of either the Liberal Party or the NDP, both can be selected. Further, the simplicity of checking one, or many boxes, means we can continue using the ballot style already used by Elections Canada, which reduces barrier to entry and cost to implement.
